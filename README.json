@@ -15,8 +15,8 @@
             "id": 149850277,
             "language": "PureScript",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-29T14:19:54Z",
-            "open_issues": 39,
+            "last_commit": "2026-12-01T21:12:21Z",
+            "open_issues": 40,
             "owner": "purescript",
             "repo": "spago",
             "stars": 830,
@@ -1462,7 +1462,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:44:27.328Z",
+    "last_updated": "2026-12-02T15:18:46.692Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curation of awesome PureScript libraries, resources and shiny things.",
